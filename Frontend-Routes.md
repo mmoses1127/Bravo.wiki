@@ -1,0 +1,26 @@
+## Frontend Routes
++ `/`
+  + `Splash`
++ `/login`
+  + `LoginForm`
++ `/signup`
+  + `SignupForm`
++ `/feed`
+  + `RideIndex`
+    + `RideIndexItem`
++ `/users/:userId`
+  + `ProfileComponent`
+  + `RideIndex`
+    + `RideIndexItem`
++ `/rides/new`
+  + `RideForm`
++ `/rides/:rideId`
+  + `RideShow`
++ `/rides/:rideId/edit`
+  + `EditRideForm`
++ `/routes/new`
+  + `Routeform`
++ `/routes/:routeId`
+  + `RouteShow`
++ `/routes/:routeId/edit`
+  + `EditRouteForm`
